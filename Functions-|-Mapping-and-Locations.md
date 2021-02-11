@@ -14,6 +14,8 @@ Here, we can edit the map, locations (waypoints), virtual walls and paths.
 Mapping is done automatically. The on-screen map will show the surrounding areas that Temi can detect. Any object you see on the map will be considered a static wall.  
 Please note that if the environment changes dramatically from this map, you may have to perform the remapping again.
 1. Once you can see that Temi recognises the relevant areas, return Temi to the home base by dragging it slowly along the ground. Alternatively, use the Following function.
+1. Follow the prompts to save your new map.
+1. **Optional**: Back up your map to the cloud and access it from the Temi Centre. Please note that to access the Temi Centre, you have to register the Temi on your account in the Temi smartphone app.
 
 scroll sideways to settings > map editor > map options, remap (on home base)
 
