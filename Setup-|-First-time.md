@@ -2,6 +2,8 @@
 
 This page is useful for instructions about setting up Temi with the Hospital Patrol App for the first time, or after a Factory Reset for Version:. Newer versions of the robot OS may deviate slightly.
 
+Please ensure you have set up the Temi Home Base properly as per the Environment Page.
+
 ## Initialisation
 
 1. Choose the system language and then press "Next". Please note that this will not affect the display language of the Hospital Patrol App.
