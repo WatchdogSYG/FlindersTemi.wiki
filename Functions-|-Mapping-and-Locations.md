@@ -1,12 +1,20 @@
-The Mapping and Locations features can also be used from the online Temi Centre, if you wish to use the smartphone and web integration. Tutorials can be found near the bottom of [this page](https://www.robotemi.com/helpdesk/#Movement%20and%20locations%20issues).
+The Mapping and Locations features can also be used from the online Temi Centre, if you wish to use the smartphone and web integration. Tutorials can be found near the bottom of [this page](https://www.robotemi.com/helpdesk/).
 ## Setting up the map
 
 Temi needs the surroundings mapped out before operation to efficiently and accurately determine its location.
 
+1. Ensure Temi is on the Home Base and is charging.
 1. Select the Apps icon in the top-right corner of the screen from the main menu.
 1. Scroll sideways to the Settings app.
-1. Choose Map Editor.
-Here, we can 
+1. Choose Map Editor.  
+Here, we can edit the map, locations (waypoints), virtual walls and paths.
+1. Choose Map Options.
+1. Choose Remap if there is an existing map. Otherwise you can begin mapping.
+1. Move Temi around the area of operation by dragging it slowly along the ground and ensuring that there is minimal wheel slip.  
+Mapping is done automatically. The on-screen map will show the surrounding areas that Temi can detect. Any object you see on the map will be considered a static wall.  
+Please note that if the environment changes dramatically from this map, you may have to perform the remapping again.
+1. Once you can see that Temi recognises the relevant areas, return Temi to the home base by dragging it slowly along the ground. Alternatively, use the Following function.
+
 scroll sideways to settings > map editor > map options, remap (on home base)
 
 Are you sure you want to reset?
