@@ -7,3 +7,11 @@ It is important to maintain a safe environment around Temi's area of operation a
 Temi uses walls and obstacles - including the Home Base - to determine its position and orientation. Ensure that there are solid walls and obstacles present. Please note that Temi will not see objects that are transparent or black, and will have difficulty seeing thin objects like chair legs.
 Determine the area of operation
 Choose waypoints that Temi will stop at
+
+## Home Base
+
+Temi's Home Base is used for navigation, positioning and charging. As per the Temi User Manual, keep the home base in a position that is:  
+* Against a wall
+* Clear from obstacles
+* In a low-traffic area
+* Not in direct sunlight (this may degrade the paint and plastic on the robot over a long time)
