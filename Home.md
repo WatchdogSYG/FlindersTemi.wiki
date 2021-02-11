@@ -5,6 +5,7 @@ This user manual will guide you through the functions, setup and troubleshooting
    1. Environment
    1. First-time setup
    1. Starting-Up and Shutting-Down
+   1. Safety Guidelines
 
 1. Functions
    1. Temi Basics
