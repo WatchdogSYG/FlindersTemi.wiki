@@ -27,3 +27,5 @@ The robot has been initialised.
 Unless it is a brand-new, out-of-the-box robot, the robot should automatically have the Hospital Patrol App installed. If not, refer to the installation page.
 
 ## Mapping and Locations
+
+Temi navigates by first mapping the surroundings into its memory, and then moving to set waypoints. The Hospital Patrol App requires two or more locations (not including the Home Base) to function. To produce a map and set waypoints, refer to the Mapping and Locations Page.
