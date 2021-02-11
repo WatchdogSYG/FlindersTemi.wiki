@@ -33,5 +33,24 @@ skip
 set locations, virtual walls and paths
 
 move temi to a location by dragging or following
+Locations options or locations app in app menu 
+set new location
+give name
 
+delete location
+select location
 
+virtual wall options
+set virtual wall 
+start
+end wall
+see wall on screen
+
+VW options
+undo recent changes
+
+path options
+add path
+start
+end path
+undo reent changes
