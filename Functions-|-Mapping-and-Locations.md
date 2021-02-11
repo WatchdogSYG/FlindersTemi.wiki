@@ -1,6 +1,12 @@
-a
+The Mapping and Locations features can also be used from the online Temi Centre, if you wish to use the smartphone and web integration. Tutorials can be found near the bottom of [this page](https://www.robotemi.com/helpdesk/#Movement%20and%20locations%20issues).
+## Setting up the map
 
-Apps from top bar
+Temi needs the surroundings mapped out before operation to efficiently and accurately determine its location.
+
+1. Select the Apps icon in the top-right corner of the screen from the main menu.
+1. Scroll sideways to the Settings app.
+1. Choose Map Editor.
+Here, we can 
 scroll sideways to settings > map editor > map options, remap (on home base)
 
 Are you sure you want to reset?
