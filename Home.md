@@ -1,5 +1,5 @@
 # Welcome to the FlindersTemi Online User Manual
-This user manual will guide you through the functions, setup and troubleshooting advice for the FlindersTemi "Hospital Patrol App" Application. There will also be a section for technical documentation.
+This user manual will guide you through the functions, setup and troubleshooting advice for the FlindersTemi "Hospital Patrol App" Application.
 
 1. Setup
    1. Environment
@@ -10,8 +10,15 @@ This user manual will guide you through the functions, setup and troubleshooting
    1. Temi Basics
    1. Mapping and Locations
    1. Using the Hospital Patrol App
-      1. 
-      1. 
+      1. Patrolling
+      1. Operator Menu
+
 1. Troubleshooting
+   1. Getting Stuck
+   1. Battery
+   1. Dispenser
 
 1. Developer
+   1. Deploying to Temi
+   1. Debugging
+   1. Accessing Documentation and Project Files
