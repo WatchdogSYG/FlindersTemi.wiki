@@ -3,3 +3,4 @@
 * [Setup | Hardware](https://github.com/WatchdogSYG/FlindersTemi/wiki/Setup-%7C-Hardware)
 * [Setup | First-time](https://github.com/WatchdogSYG/FlindersTemi/wiki/Setup-%7C-First-time)
 * [Setup | Startup and Shutdown](https://github.com/WatchdogSYG/FlindersTemi/wiki/Setup-%7C-Startup-and-Shutdown)
+* [Setup | Safety](https://github.com/WatchdogSYG/FlindersTemi/wiki/Setup-%7C-Safety)
