@@ -1,4 +1,5 @@
 The Mapping and Locations features can also be used from the online Temi Centre, if you wish to use the smartphone and web integration. Tutorials can be found near the bottom of [this page](https://www.robotemi.com/helpdesk/).
+
 ## Mapping Your Surroundings
 
 Temi needs the surroundings mapped out before operation to efficiently and accurately determine its location.
@@ -16,24 +17,6 @@ Please note that if the environment changes dramatically from this map, you may 
 1. Once you can see that Temi recognises the relevant areas, return Temi to the home base by pushing it slowly along the ground. Alternatively, use the Following function.
 1. Follow the prompts to save your new map.
 1. **Optional**: Back up your map to the cloud and access it from the Temi Center. Please note that to access the Temi Center, you have to register the Temi on your account in the Temi smartphone app.
-
-
-scroll sideways to settings > map editor > map options, remap (on home base)
-Are you sure you want to reset?
-All locations will be reset.
-Yes
-The map was reset and all locatoins are deleted
-Please remap and save new locations
-dismiss
-move temi so that the map displays your operational area return to hb
-Save current map
-Save
-Have you finished mapping
-Yes
-Would you like to backup your map
-No, backup
-add path
-skip
 
 ## Managing Locations
 
