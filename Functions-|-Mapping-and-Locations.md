@@ -1,5 +1,5 @@
 The Mapping and Locations features can also be used from the online Temi Centre, if you wish to use the smartphone and web integration. Tutorials can be found near the bottom of [this page](https://www.robotemi.com/helpdesk/).
-## Setting up the map
+## Mapping Your Surroundings
 
 Temi needs the surroundings mapped out before operation to efficiently and accurately determine its location.
 
