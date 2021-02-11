@@ -22,6 +22,15 @@ the smartphone app functions, but registration is still necessary.
 
 The robot has been initialised.
 
+## Hardware
+
+1. Assemble the mount onto the robot tray.
+1. Screw the dispenser onto the acrylic plate.
+3. Insert the plate into the mount slot.
+4. Ensure all bolts and nuts are securely fastened.
+
+Refer to the Hardware page for detailed instructions.
+
 ## Installing the Hospital Patrol App
 
 Unless it is a brand-new, out-of-the-box robot, the robot should automatically have the Hospital Patrol App installed. If not, refer to the installation page.
