@@ -1,5 +1,6 @@
 # Welcome to the FlindersTemi Online User Manual
-This user manual will guide you through the functions, setup and troubleshooting advice for the FlindersTemi "Hospital Patrol App" Application.
+This user manual will guide you through the functions, setup and troubleshooting advice for the FlindersTemi "Hospital Patrol App" Application.  
+More information can be found in the [Temi User Manual](https://github.com/temistore/usermanual/raw/master/temi_User_Manual.pdf), the physical manuals for the dispenser and the Temi tutorials that are available online and loaded onto the robot itself.
 
 1. Setup
    1. Environment
@@ -19,6 +20,7 @@ This user manual will guide you through the functions, setup and troubleshooting
    1. Getting Stuck
    1. Battery
    1. Dispenser
+   1. Official Temi Help Desk and Customer Support
 
 1. Developer
    1. Deploying to Temi
