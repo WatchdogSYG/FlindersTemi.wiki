@@ -84,17 +84,27 @@ Add Virtual Wall
 1. Select End Wall when you are done.
 1. Observe the virtual wall as a red line on the on-screen map.
 
-Remove Last Virtual Wall
+Remove Latest Virtual Wall
 
-1. From the Map Editor, select Virtual Wall Options.
+1. Open the Map Editor from the Temi App Menu.
+1. Select Virtual Wall Options.
 1. Select Undo Recent Changes. This will erase the last Virtual Wall. Repeat to remove multiple Virtual Walls.
 
 ## Manage Paths
-path options
-add path
-start
-end path
-undo reent changes
+When navigating, Temi can try to follow user-defined paths when moving near them. Use this feature to optimise, customise and ensure the safety of the paths that Temi takes between Locations (waypoints).
 
-## Defining Virtual Walls
-## Defining Paths
+Add Path
+
+1. Open the Map Editor from the Temi App Menu
+1. Select Path Options
+1. Select Set Path
+1. Follow the on-screen prompts instructing you to move Temi to the start of the Path.
+1. Use Temi to trace the Path by dragging or using the following function.
+1. Select End Path when you are done.
+1. Observe the path as a green line on the on-screen map.
+
+Remove Latest Path
+
+1. Open the Map Editor from the Temi App Menu.
+1. Select Path Options.
+1. Select Undo Recent Changes. This will erase the last Path. Repeat to remove multiple Paths.
