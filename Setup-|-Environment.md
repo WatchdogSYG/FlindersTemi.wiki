@@ -14,4 +14,5 @@ Temi's Home Base is used for navigation, positioning and charging. As per the Te
 * Against a wall
 * Clear from obstacles
 * In a low-traffic area
+* Not against a wall with unusual patterns or materials (reflective, curved surfaces etc.)
 * Not in direct sunlight (this may degrade the paint and plastic on the robot over a long time)
