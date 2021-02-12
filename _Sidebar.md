@@ -12,3 +12,6 @@
 * [Troubleshooting | Battery](https://github.com/WatchdogSYG/FlindersTemi/wiki/Troubleshooting-|-Battery)
 * [Troubleshooting | Dispenser](https://github.com/WatchdogSYG/FlindersTemi/wiki/Troubleshooting-|-Dispenser)
 * [Troubleshooting | Customer Support](https://github.com/WatchdogSYG/FlindersTemi/wiki/Troubleshooting-|-Customer-Support)
+* [Dev | Deploying to Temi](https://github.com/WatchdogSYG/FlindersTemi/wiki/Dev-%7C-Deploying-to-Temi)
+* [Dev | Debugging](https://github.com/WatchdogSYG/FlindersTemi/wiki/Dev-%7C-Debugging)
+* []()
