@@ -1,5 +1,3 @@
-## Permissions
-
 # Main Menu
 The main menu is the customer-facing display. It contains the following elements.
 
@@ -26,7 +24,42 @@ The Operator Menu contains controls for the robot that only staff should use. To
 Press the _`i`_ button to view the required license information about assets this app uses. Remember to press Back to go back the Main Menu.
 
 # Operator Menu
+The Operator Menu contains controls that only staff should be able to use.
 
+### Stopping the robot
+Press the `STOP` button to emergency stop the routine. If the robot continues to move, tap Temi on the head to initiate following mode and stop its movement.
+
+### Home Base Shortcut
+You can quickly stop the routine and send Temi to the Home Base by tapping the `STOP AND RETURN TO THE HOME BASE` button.
+
+### Restarting
+You can restart the app by pressing the `RESTART` button. This should be your first call when troubleshooting. There are some functions that will not work until after a restart. For example, you need to restart the app after an emergency stop. On the occasion that pressing restart does not return you to the main menu, simply go to the Temi App Menu and select the Hospital patrol App again.
+
+### Accessing the User Manual and Wiki
+Scan the QR code on the screen using your mobile device to go to the [GitHub code repository)[https://github.com/WatchdogSYG/FlindersTemi/] and view help documentation.
 
 # Battery Management
+Temi will automatically monitor its battery level and visit the home base as needed.
+
+### Parameters
+`LOW = 15%`  
+`MED = 40%`  
+`FULL = 100%`  
+
+These parameters should not need to be changed often. If you require a change for some reason, re-install the application after editing the parameters in the `sample\src\main\res\values\DefaultOperationalParameters.xml` file.
+
+### Low Battery on Startup
+If Temi is on low battery when you try to start the patrol, it will ask you to charge it first. You can then follow the prompts to send Temi to the Home Base, or you can manually move Temi onto the Home Base charging station.
+
+After Temi has reached full battery, it will begin its patrol as normal.
+
+### Force Start Patrol
+During normal operation, Temi will sometimes visit the home base to charge. It will charge to full battery and automatically return to patrolling. If the charge is above `MED = 40%`, Temi will provide you an option on the Main Menu to start the patrol immediately and continue as normal.
+
+### Auto-start Toggle
+While charging as part of its normal routine, Temi will provide you an option on the main Manu to toggle the auto-start feature. Use this to tell Temi to stay at the home base after charging. You can then manually activate the patrol at any time.
+
+
+
+
 
