@@ -17,7 +17,7 @@ see your preferred network, try selecting "Add Network" and manually providing n
     The developers of Temi have included a mandatory registration to the Temi smartphone app. The smartphone app allows you to become the "owner" of the 
 robot and use advanced functions such as remote control, battery monitoring, sequences and more. The Hospital Patrol App will not require the use of 
 the smartphone app functions, but registration is still necessary.  
-    **IMPORTANT**: It is reccommended that you do not allow the smartphone app permission to access your contacts. It may ask several times but it is safer to deny permission. Allowing the permission will store some of your contacts on the Temi robot which may allow unauthorised use of your data.
+    **IMPORTANT**: It is reccommended that you do not allow the smartphone app permission to access your contacts. It may ask several times but it is safer to deny permission. Allowing the permission will store some of your contacts on the Temi robot which may allow unauthorised use of your data. The hospital Patrol App does not require the Contacts permission.
 
 1. Choose the personal assistant.  
     Choose the "Hey, temi" option. Selecting an option with Alexa integration is unnecessary and requires an Amazon account.
@@ -28,7 +28,7 @@ The robot has been initialised.
 
 Unless it is a brand-new, out-of-the-box robot, the robot should automatically have the Hospital Patrol App installed. If not, refer to the installation page.
 
-When starting the Hospital Patrol App for the first time, it may ask for the **Kiosk** Permission and the **Settings** Permission. Grant these permissions in order to use the app. The permissions allow the app to modify settings such as robot speed and privacy mode.
+When starting the Hospital Patrol App for the first time, it may ask for the `Kiosk` Permission and the `Settings` Permission. Grant these permissions in order to use the app. The permissions allow the app to modify settings such as robot speed and privacy mode.
 
 ## Hardware
 
