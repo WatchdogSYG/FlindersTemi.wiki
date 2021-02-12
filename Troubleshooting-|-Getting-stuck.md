@@ -1,5 +1,5 @@
 # Navigation
-Temi may occasionally get stuck during navigation. The following text will provide troubleshooting advice for scenarios that may occur. If none of these troubleshooting tips are of use, consider troubleshooting via the [Help Desk](https://www.robotemi.com/helpdesk/), or [contacting Customer Support](https://www.robotemi.com/contact/).
+Temi may occasionally get stuck during navigation. The following text will provide troubleshooting advice for scenarios that may occur. If none of these troubleshooting tips are of use, consider troubleshooting via the [Help Desk](https://www.robotemi.com/helpdesk/), or contacting [Customer Support](https://www.robotemi.com/contact/).
 
 ### Temi is going into a place where it shouldn't.
 * Tap Temi on the head to stop its navigation and activate follow mode. You may have to restart the app after.
