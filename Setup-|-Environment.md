@@ -5,8 +5,8 @@ It is important to maintain a safe environment around Temi's area of operation a
 ## Walls and Obstacles
 
 Temi uses walls and obstacles - including the Home Base - to determine its position and orientation. Ensure that there are solid walls and obstacles present. Please note that Temi will not see objects that are transparent or black, and will have difficulty seeing thin objects like chair legs.
-Determine the area of operation
-Choose waypoints that Temi will stop at
+
+Determine the area of operation and visualise the waypoints the Temi will stop at. Ensure that Temi will be able to physically reach the desired locations.
 
 ## Home Base
 
