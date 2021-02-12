@@ -1,12 +1,13 @@
 You can reinstall the Hospital Patrol App for debugging or modification purposes. The software was tested on the following versions of underlying software:  
 
-* Robox Version :
-* OS Version :
+* `Robox Version :0`
+* `OS Version :0`
+* `SDK Version:0`
 
 ## Installing
 
 1. Clone the APK from this repository to your machine.
-1. Follow the tutorial on the main master branch [wiki](https://github.com/robotemi/sdk/wiki/Installing-and-Uninstalling-temi-Applications) to connect to the machine via wireless ADB.
+1. Follow the tutorial on the main master branch [wiki](https://github.com/robotemi/sdk/wiki/Installing-and-Uninstalling-temi-Applications) to connect to Temi via wireless ADB.
 
 ## Parameters
 
