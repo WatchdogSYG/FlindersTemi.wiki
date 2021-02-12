@@ -5,7 +5,7 @@ You can reinstall the Hospital Patrol App for debugging or modification purposes
 
 ## Installing
 
-1. Clone this repository to your machine.
+1. Clone the APK from this repository to your machine.
 1. Follow the tutorial on the main master branch [wiki](https://github.com/robotemi/sdk/wiki/Installing-and-Uninstalling-temi-Applications) to connect to the machine via wireless ADB.
 
 ## Parameters
