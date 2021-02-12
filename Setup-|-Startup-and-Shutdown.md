@@ -6,7 +6,7 @@ Simply tap the power button behind the screen, on the neck of the robot. Temi wi
 
 ## Shutting down
 
-1. Simply tap the power button behind the screen, on the neck of the robot. Then select Shutdown. 
+1. Simply tap the power button behind the screen, on the neck of the robot. Then select `Shutdown`. 
 1. If the robot is glitching and you are unable to press Shutdown, then hold the power button for a few seconds, and the robot will power off. It is recommended to use the first option.
 
 Please note that there is usually no reason to power Temi off. Leaving Temi off for extended periods may degrade the battery life so it is recommended to leave Temi on and charging at the Home Base which will optimise its battery life.
