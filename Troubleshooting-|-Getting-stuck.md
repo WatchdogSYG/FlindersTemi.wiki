@@ -66,4 +66,5 @@ Temi requires obstacles and walls to accurately pathfind through the world. If i
 * Try restarting the machine.
 * Try re-uploading the Hospital Patrol App.
 * Contact [Customer Support](https://www.robotemi.com/contact/).
+* Raise an issue on the Github [Repository](https://github.com/WatchdogSYG/FlindersTemi/).
 
