@@ -1,1 +1,3 @@
-init
+Developing and Debugging for the app can be acheived by connecting to the Temi machine through ADB and viewing Log data through logcat. Instructions for connecting to the machine can be found [here](https://github.com/robotemi/sdk/wiki/Installing-and-Uninstalling-temi-Applications).
+
+There is a known issue where re-uploading the app to the machine may cause the Temi OS to restart the app as per the Kiosk settings, and therefore killing the process and denying the developer from viewing logcat. Connecting logcat to the relevant process does not usually solve this problem and a restart of the machine is usually required.
