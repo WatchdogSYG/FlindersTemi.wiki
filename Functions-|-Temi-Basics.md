@@ -13,7 +13,7 @@ See the [Mapping and Locations](https://github.com/WatchdogSYG/FlindersTemi/wiki
 * Temi will automatically pathfind its way to the set location.
 
 ## Power
-See the (Starting-up and Shutting-down)[https://github.com/WatchdogSYG/FlindersTemi/wiki/Setup-%7C-Startup-and-Shutdown] wiki page on power cycling information.
+See the [Starting-up and Shutting-down](https://github.com/WatchdogSYG/FlindersTemi/wiki/Setup-%7C-Startup-and-Shutdown) wiki page on power cycling information.
 
 Temi charges its battery when it is sitting on the Home Base. You can either manually move Temi to the base, or tell it to go to the Home Base using the Location functions. It is reccommended to keep Temi powered on and charging when not in use.
 
