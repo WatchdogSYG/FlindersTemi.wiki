@@ -13,8 +13,6 @@ More information can be found in the [Temi User Manual](https://github.com/temis
    1. Temi Basics
    1. Mapping and Locations
    1. Using the Hospital Patrol App
-      1. Patrolling
-      1. Operator Menu
 
 1. Troubleshooting
    1. Getting Stuck
