@@ -24,6 +24,12 @@ the smartphone app functions, but registration is still necessary.
 
 The robot has been initialised.
 
+## Installing the Hospital Patrol App
+
+Unless it is a brand-new, out-of-the-box robot, the robot should automatically have the Hospital Patrol App installed. If not, refer to the installation page.
+
+When starting the Hospital Patrol App for the first time, it may ask for the **Kiosk** Permission and the **Settings** Permission. Grant these permissions in order to use the app. The permissions allow the app to modify settings such as robot speed and privacy mode.
+
 ## Hardware
 
 1. Assemble the mount onto the robot tray.
@@ -32,10 +38,6 @@ The robot has been initialised.
 4. Ensure all bolts and nuts are securely fastened.
 
 Refer to the Hardware page for detailed instructions.
-
-## Installing the Hospital Patrol App
-
-Unless it is a brand-new, out-of-the-box robot, the robot should automatically have the Hospital Patrol App installed. If not, refer to the installation page.
 
 ## Mapping and Locations
 
