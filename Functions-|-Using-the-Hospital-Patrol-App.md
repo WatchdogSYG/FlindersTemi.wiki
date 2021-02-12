@@ -42,6 +42,12 @@ Scan the QR code on the screen using your mobile device to go to the [GitHub cod
 Temi will automatically monitor its battery level and visit the home base as needed.
 
 ### Parameters
+Temi uses these parameters to determine when it should charge.  
+
+Temi will always go to charge when at or below `LOW`.  
+Between `MED` and `FULL`, you can tell Temi to start the patrol immediately.  
+Temi will start patrolling automatically when it reaches `FULL`, unless you have told it not to.
+
 `LOW = 15%`  
 `MED = 40%`  
 `FULL = 100%`  
