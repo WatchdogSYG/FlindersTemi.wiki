@@ -1,9 +1,11 @@
 You can reinstall the Hospital Patrol App for debugging or modification purposes. The software was tested on the following versions of underlying software:  
 
-* `Robox Version :0`
-* `OS Version :0`
-* `SDK Version:0`
+* `Robox OS Version____: 123.75`
+* `Launcher OS Version_: 14312`
+* `SDK Version_________: 0.10.71`
+* `Firmware Version____: 20201216.154352`
 
+Avoid updating the system software unless necessary. The Hospital Patrol App has only been tested on the above versions.
 ## Installing
 
 1. Clone the APK from this repository to your machine.
