@@ -14,11 +14,14 @@ Temi should only be operated on surfaces that are dry, smooth and flat. Do not u
 
 * Outdoor surfaces
 * Carpet or rugs
+* Raised door thresholds
 * Bumpy terrain
 * Inclined surfaces
 * Wet surfaces
 
 Do not operate Temi at all near wet surfaces that are being cleaned, there is no guarantee that Temi will avoid the wet area.
+
+**IMPORTANT**: If there are downward stairs nearby, ensure Temi will not move near it using the virtual wall settings and using the safety mode available in the `Settings` App.
 
 ## Home Base
 
