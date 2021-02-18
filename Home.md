@@ -18,7 +18,6 @@ More information can be found in the [Temi User Manual](https://github.com/temis
    1. Getting Stuck
    1. Battery
    1. Dispenser
-   1. Official Temi Help Desk and Customer Support
 
 1. Developer
    1. Deploying to Temi
