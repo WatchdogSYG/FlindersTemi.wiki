@@ -8,6 +8,18 @@ Temi uses walls and obstacles - including the Home Base - to determine its posit
 
 Determine the area of operation and visualise the waypoints the Temi will stop at. Ensure that Temi will be able to physically reach the desired locations.
 
+## Ground Surfaces
+
+Temi should only be operated on surfaces that are dry, smooth and flat. Do not use Temi on:
+
+* Outdoor surfaces
+* Carpet or rugs
+* Bumpy terrain
+* Inclined surfaces
+* Wet surfaces
+
+Do not operate Temi at all near wet surfaces that are being cleaned, there is no guarantee that Temi will avoid the wet area.
+
 ## Home Base
 
 Temi's Home Base is used for navigation, positioning and charging. As per the Temi User Manual, keep the home base in a position that is:  
