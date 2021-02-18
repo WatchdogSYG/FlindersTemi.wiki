@@ -1,5 +1,5 @@
 ## Warnings
-*IMPORTANT*: Please read the warnings below and in the [Temi User Manual](https://raw.githubusercontent.com/temistore/usermanual/master/temi_User_Manual.pdf) and follow them at all times.
+*IMPORTANT*: Please read the warnings below and in the [Temi User Manual](https://raw.githubusercontent.com/temistore/usermanual/master/temi_User_Manual.pdf) and follow them at all times. These warnings are in addition to any warnings found in the [Temi User Manual](https://raw.githubusercontent.com/temistore/usermanual/master/temi_User_Manual.pdf).
 
 * Always keep Temi under human supervision.
 
