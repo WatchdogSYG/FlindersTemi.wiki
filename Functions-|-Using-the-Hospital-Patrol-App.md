@@ -1,3 +1,12 @@
+# Patrol Functionality
+The robot's patrol consists of the following.
+
+1. Go to a (the next) waypoint, while speaking and avoiding obstacles.
+1. Wait at a waypoint and allow people to take dispenser while searching for people using its camera.
+    1. If a person is found, talk to them and face them.
+Repeat.
+
+If Temi's Battery falls low, it will return to the home base to charge. More information on Temi's battery management can be read in the _Battery Management_ section below.
 # Main Menu
 The main menu is the customer-facing display. It contains the following elements.
 
