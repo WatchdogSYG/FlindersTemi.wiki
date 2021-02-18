@@ -1,1 +1,1 @@
-init
+Some Project Files are available for further development in the [`/project`](https://github.com/WatchdogSYG/FlindersTemi/tree/master/project) directory.
