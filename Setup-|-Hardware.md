@@ -3,7 +3,7 @@
 1. Open the cover
 1. Align the dispenser with holes
 1. Screw in the dispenser
-1. Insert the sanitiser refil
+1. Insert the sanitiser refill
 1. Insert the batteries
 1. Close the cover
 
@@ -23,4 +23,5 @@
 ### Attaching the Dispenser to the Mount
 
 1. Slot the plate with the installed dispenser into the slot provided on the base plate ensuring that the dispenser faces forwards.
-1, Use the two remaining screws and nuts to fasten the plate to the mount. There is no need to tighten the nuts too much and cause deformation.
+1. Use the two remaining screws and nuts to fasten the plate to the mount. There is no need to tighten the nuts too much and cause deformation.
+1. Place a clean drip tray in to the emboss provided.
