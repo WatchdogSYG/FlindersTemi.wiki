@@ -3,11 +3,11 @@ This user manual will guide you through the functions, setup and troubleshooting
 More information can be found in the [Temi User Manual](https://github.com/temistore/usermanual/raw/master/temi_User_Manual.pdf), the physical manuals for the dispenser and the Temi tutorials that are available online and loaded onto the robot itself.
 
 1. Setup
+   1. Safety and Warnings
    1. Environment
    1. Hardware
    1. First-time setup
    1. Starting-Up and Shutting-Down
-   1. Safety Guidelines
 
 1. Functions
    1. Temi Basics
