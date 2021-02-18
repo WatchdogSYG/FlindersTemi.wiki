@@ -1,7 +1,34 @@
 ## Warnings
-*IMPORTANT*: Please read the warnings and follow them at all times.
+*IMPORTANT*: Please read the warnings below and in the [Temi User Manual](https://raw.githubusercontent.com/temistore/usermanual/master/temi_User_Manual.pdf) and follow them at all times.
 
+* Always keep Temi under human supervision.
 
+### Mechanical
+* Only operate Temi on flat, smooth, dry surfaces.
+* Only use the prescribed dispenser on the robot. Other dispensers have not been tested and may cause too much instability.
+* Operate and Store Temi away from direct sunlight and extreme heat.
+* Do not cover any sensors on the robot.
+* Do not lean or prop up any object against the robot.
+* Do not tighten the screws and nuts such that it deforms the plastic parts.
+* Do not operate Temi outdoors.
+* Do not operate Temi in the presence of fire or flammable materials.
+* Keep hair and clothes from moving parts.
+* Keep Temi away from strong magnetic fields.
+* Keep children and pets away from the robot.
+
+### Electrical
+* Ensure all electrical devices are electrically tagged and tested.
+* Do not attempt to modify the electrical systems of the robot.
+* Only use the provided battery with the robot.
+* Do not modify or damage the battery.
+
+### Software
+* Do not operate the robot while it is mute.
+* Do not update the system software unless necessary since the FlindersTemi app has only been tested on the current version.
+* Do not connect Temi to a network that may allow others to access private data. Only use secure or isolated networks.
+
+### Biological
+* Regularly clean the device and parts to avoid propagation of pathogens.
 
 ## Robot Hazards
 * Collision  
