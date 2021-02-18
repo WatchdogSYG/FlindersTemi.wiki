@@ -1,3 +1,8 @@
+## Warnings
+*IMPORTANT*: Please read the warnings and follow them at all times.
+
+
+
 ## Robot Hazards
 * Collision  
 The robot's collision avoidance is not perfect, and high-speed objects such as trolleys or people may cause damage or injury. Please ensure the following controls are implemented at all times.
