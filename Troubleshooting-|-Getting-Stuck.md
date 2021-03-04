@@ -63,6 +63,10 @@ Temi requires obstacles and walls to accurately pathfind through the world. If i
 * If the software is glitching, tap the follow button on Temi's head to stop the robot's movement. Proceed to restart the machine using the power button.
 
 ## Something else is wrong.
+
+Consider the following:
+
+
 * Try restarting the machine.
 * Try re-uploading the `Hospital Patrol App`.
 * Contact [Customer Support](https://www.robotemi.com/contact/).
