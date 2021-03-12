@@ -57,8 +57,8 @@ Temi will always go to charge when at or below `LOW`.
 Between `MED` and `FULL`, you can tell Temi to start the patrol immediately.  
 Temi will start patrolling automatically when it reaches `FULL`, unless you have told it not to.
 
-`LOW  =  15%`  
-`MED  =  40%`  
+`LOW  =  25%`  
+`MED  =  50%`  
 `FULL = 100%`  
 
 These parameters should not need to be changed often. If you require a change for some reason, re-install the application after editing the parameters in the `sample\src\main\res\values\DefaultOperationalParameters.xml` file.
@@ -69,7 +69,7 @@ If Temi is on low battery when you try to start the patrol, it will ask you to c
 After Temi has reached full battery, it will begin its patrol as normal.
 
 ### Force Start Patrol
-During normal operation, Temi will sometimes visit the `Home Base` to charge. It will charge to full battery and automatically return to patrolling. If the charge is above `MED = 40%`, Temi will provide you an option on the Main Menu to start the patrol immediately and continue as normal.
+During normal operation, Temi will sometimes visit the `Home Base` to charge. It will charge to full battery and automatically return to patrolling. If the charge is above `MED = 50%`, Temi will provide you an option on the Main Menu to start the patrol immediately and continue as normal.
 
 ### Auto-start Toggle
 While charging as part of its normal routine, Temi will provide you an option on the `Main Menu` to toggle the auto-start feature. Use this to tell Temi to stay at the home base after charging. You can then manually activate the patrol at any time.
